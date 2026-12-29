@@ -1,0 +1,14 @@
+# FTR-PM-SRC-001 — Реестр оснований
+Версия 0.1 | 29.12.2026 | DRAFT | Владелец: ViktorKVS | Квалификация: NOT_PERFORMED
+
+[Навигация](../../README.md)
+
+Проверено чтением через GitHub 29.12.2026; зафиксированы SHA содержимого (blob), не SHA коммита.
+
+| ID | Источник | Blob SHA | Применение |
+|---|---|---|---|
+| SRC-01 | [FTR-ENG-LOOP-001.md](https://github.com/VictorKVS/FATHER-Agent-Reference-Architecture/blob/main/standards/FTR-ENG-LOOP-001.md) | 7a62f6fec3ae226c47839a9e0cb62c077acfd62a | Переходы G1/G2 и ICOM |
+| SRC-02 | [ROLE_PASSPORT_TEMPLATE.md](https://github.com/VictorKVS/FATHER-Agent-Reference-Architecture/blob/main/standards/role-passports/ROLE_PASSPORT_TEMPLATE.md) | 6b64e1830468cc478c970a3ab81f3e3020008189 | Профессия прежде агента; документ и контроль |
+| SRC-03 | [ROLE-PM.md](https://github.com/VictorKVS/FATHER-Agent-Reference-Architecture/blob/main/standards/role-passports/ROLE-PM.md) | 3043ca87d598ccdc407f801115be85792b8c4a1c | Канонические входы/выходы и трудовые функции |
+
+Внутренние источники имеют статус проекта стандартов. Научные публикации, профессиональные стандарты, нормативные требования, актуальные редакции и область применимости предстоит исследовать и проверить отдельно; на этом этапе соответствие ГОСТ/ISO не заявляется. Никаких внешних рыночных фактов не добавлено.
