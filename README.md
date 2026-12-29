@@ -6,6 +6,10 @@
 Профессиональный агент управления продуктами: ПО, ИИ-агенты и мультиагентные системы. Миссия — преобразовать идею владельца в доказательный, экономически обоснованный комплект продуктовых документов для Business Analyst. Продуктовая роль не равна классу агента A0–A7.
 
 ## Навигация
+**[Открыть полный альбом документации](docs/README.md)**
+
+[Идея](docs/idea/README.md) → [Профессия](docs/role/README.md) → [Чёрный ящик](docs/architecture/README.md) → [Документы](docs/contracts/README.md) → [Контроль](docs/assurance/README.md)
+
 - [Паспорт идеи](docs/idea/FTR-PM-IDEA-001.md)
 - [Чёрный ящик и ICOM](docs/architecture/BLACK_BOX.md)
 - [Паспорт профессии](docs/role/ROLE-PM.md)
@@ -13,7 +17,7 @@
 - [Каталог выходных документов](docs/contracts/OUTPUTS.md)
 - [Стандарт паспорта документа](docs/contracts/DOCUMENT_TEMPLATE.md)
 - [Экономика](docs/economics/ECONOMICS.md)
-- [Матрица прослеживаемости](docs/assurance/RTM.csv)
+- [Матрица прослеживаемости](docs/assurance/RTM.md) · [CSV](docs/assurance/RTM.csv)
 - [План проверок](docs/assurance/TEST_PLAN.md)
 - [Реестр источников](docs/research/SOURCES.md)
 - [Решения ADR](docs/adr/ADR-001.md)
