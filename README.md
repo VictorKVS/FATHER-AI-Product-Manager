@@ -40,3 +40,11 @@
 
 ## Вход заказчика и производственный маршрут
 - [Опросник](docs/contracts/CUSTOMER_QUESTIONNAIRE.md) · [Нормализация требований](docs/contracts/REQUIREMENT_NORMALIZATION.md) · [Заполнение документов](docs/contracts/DOCUMENT_PRODUCTION_RAILS.md)
+
+## Производственный алгоритмический альбом PM-R10
+- [31 алгоритм документов](docs/contracts/ALGORITHM_ALBUM.md)
+- [Выбор комплекта LIGHT / MEDIUM / EXTENDED](docs/contracts/DOCUMENT_PACKAGE_PROFILE.md)
+- [Профессиональная база знаний](docs/research/PROFESSIONAL_KB.md)
+- [Интернет-исследование рынка, цен и похожих работ](docs/research/WEB_RESEARCH_PROTOCOL.md)
+
+Статус: проект v0.1, без реализации, загрузки полного корпуса и квалификации.

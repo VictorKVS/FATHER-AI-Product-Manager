@@ -21,3 +21,8 @@
 - [05. Исследования и основания](../research/README.md) →
 
 [Альбом документации](../README.md) · [Главная](../../README.md)
+
+## Алгоритмическая спецификация
+- [Алгоритмы 31 типа](ALGORITHM_ALBUM.md)
+- [Профили состава](DOCUMENT_PACKAGE_PROFILE.md)
+- [Исследование рынка](../research/WEB_RESEARCH_PROTOCOL.md) · [KB профессии](../research/PROFESSIONAL_KB.md)

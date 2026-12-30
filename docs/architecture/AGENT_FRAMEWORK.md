@@ -49,3 +49,6 @@ PM-R09: AP-03 извлекает ответы с provenance; AP-04 нормал�
 
 ---
 [Главная](../../README.md) · [Альбом документации](../README.md)
+
+## PM-R10 — алгоритмический контур (проект)
+AP-02/03/08/09: допущенный публичный поиск, версионированная KB методов, scoped evidence; AP-04/05/06/10: manifest профиля, граф зависимостей документов, исполнение алгоритмов и инвалидация; AP-12: проекции A0; AP-13/16/17: SEC, аудит, запрет внешней передачи без полномочий. [Алгоритмы](../contracts/ALGORITHM_ALBUM.md) · [Профили](../contracts/DOCUMENT_PACKAGE_PROFILE.md) · [KB](../research/PROFESSIONAL_KB.md) · [WEB](../research/WEB_RESEARCH_PROTOCOL.md). Класс/стек не изменены.

@@ -52,3 +52,9 @@
 
 ## Вход заказчика и производственный маршрут
 - [Опросник](contracts/CUSTOMER_QUESTIONNAIRE.md) · [Нормализация](contracts/REQUIREMENT_NORMALIZATION.md) · [Маршрут](contracts/DOCUMENT_PRODUCTION_RAILS.md)
+
+## Алгоритмы подготовки документации (PM-R10)
+- [Алгоритмический альбом](contracts/ALGORITHM_ALBUM.md)
+- [Профили комплекта и сводный отчёт](contracts/DOCUMENT_PACKAGE_PROFILE.md)
+- [Профессиональная база знаний](research/PROFESSIONAL_KB.md)
+- [Интернет-исследование](research/WEB_RESEARCH_PROTOCOL.md)

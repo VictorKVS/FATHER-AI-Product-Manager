@@ -53,3 +53,6 @@ PM-R09: [опросник](contracts/CUSTOMER_QUESTIONNAIRE.md), [нормали
 
 ---
 [Главная](../README.md) · [Альбом документации](README.md)
+
+## PM-R10 — алгоритмы профессии
+Проект: [31 алгоритм](contracts/ALGORITHM_ALBUM.md), [условный состав](contracts/DOCUMENT_PACKAGE_PROFILE.md), [KB](research/PROFESSIONAL_KB.md), [WEB](research/WEB_RESEARCH_PROTOCOL.md). Далее: легальные источники и верификация методов (начать с требований); машинно-проверяемые входы/выходы и эталонные заполненные формы на MEDIUM PM-CASE-001; проект SA/ARCH/SA-2 и G2; реализация и независимое испытание T14.
