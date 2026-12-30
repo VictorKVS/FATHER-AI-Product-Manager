@@ -9,6 +9,7 @@
 
 - [Документы Presales](PRESALES_DOCUMENTS.md)
 - [Контракт реестра возможностей](CAPABILITY_REGISTRY.md)
+- [Первичная инспекция возможностей](CAPABILITY_INSPECTION.md)
 
 ## Переходы между разделами
 - ← [03. Внешняя модель](../architecture/README.md)

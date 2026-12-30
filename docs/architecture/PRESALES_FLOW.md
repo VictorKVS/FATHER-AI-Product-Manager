@@ -49,5 +49,9 @@ G1 и G2 сохраняют исходный смысл: предварител�
 ## Сквозная строка трассировки
 customer_req_id, request_revision, обязательность, критерий приёмки, capability_id, capability_revision, evidence_ref, GAP_status, объяснение, work_item_id, estimate_ref, risk_ref, proposal_clause_id, acceptance_test_id, approval_state. Версии фиксируются на момент формирования КП; изменение входа или доказательства инициирует impact-анализ и повторное согласование. В [каталоге Presales](../contracts/PRESALES_DOCUMENTS.md) определены входы и выходы.
 
+
+## Поиск дополнительных способов исполнения (PM-R08)
+GAP запускает не автоматический отказ, а анализ make/reuse/adapt/buy/partner/research. Классификация источника не подменяет статус соответствия: EXTERNAL/PARTNER/NEW_RESEARCH — варианты получения возможности, а не READY. NO_BID только после оценки разумных вариантов или при явном запрете/лимите, решение владельца. [Снимок инспекции](../contracts/CAPABILITY_INSPECTION.md).
+
 ---
 [Главная](../../README.md) · [Альбом документации](../README.md)

@@ -18,6 +18,7 @@
 - [Сквозной цикл Presales](docs/architecture/PRESALES_FLOW.md)
 - [Документы Presales](docs/contracts/PRESALES_DOCUMENTS.md)
 - [Контракт реестра возможностей](docs/contracts/CAPABILITY_REGISTRY.md)
+- [Первичная инспекция возможностей](docs/contracts/CAPABILITY_INSPECTION.md)
 - [Каталог входных документов](docs/contracts/INPUTS.md)
 - [Каталог выходных документов](docs/contracts/OUTPUTS.md)
 - [Стандарт паспорта документа](docs/contracts/DOCUMENT_TEMPLATE.md)
