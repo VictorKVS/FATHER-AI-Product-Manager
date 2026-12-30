@@ -34,5 +34,8 @@ PM-F07: исследовать запрос и критерии заказчик
 - [Источники](../research/SOURCES.md)
 - [План испытаний](../assurance/TEST_PLAN.md)
 
+
+PM-F07 включает прогрессивное интервью, нормализацию и подготовку продуктовой базовой линии PM-R09. [Форма](../contracts/CUSTOMER_QUESTIONNAIRE.md) · [нормализация](../contracts/REQUIREMENT_NORMALIZATION.md).
+
 ---
 [Главная](../../README.md) · [Альбом документации](../README.md)

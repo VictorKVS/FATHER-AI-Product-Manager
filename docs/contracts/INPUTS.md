@@ -4,7 +4,7 @@
 <!-- FATHER-NAV:BEGIN -->
 **Навигация:** [Главная](../../README.md) → [Альбом документации](../README.md) → [04. Контракты документов](README.md) → Входные документы
 
-← [Контур Presales](../architecture/PRESALES_FLOW.md) · [Шаблон документа](DOCUMENT_TEMPLATE.md) →
+← [Контур Presales](../architecture/PRESALES_FLOW.md) · [Опросник заказчика](CUSTOMER_QUESTIONNAIRE.md) →
 <!-- FATHER-NAV:END -->
 
 [Шаблон](DOCUMENT_TEMPLATE.md)
@@ -37,6 +37,9 @@
 - [Выходные документы](OUTPUTS.md)
 - [Шаблон документа](DOCUMENT_TEMPLATE.md)
 - [Матрица RTM](../assurance/RTM.md)
+
+
+Первый универсальный вход PRE-IN-01–05: [опросник](CUSTOMER_QUESTIONNAIRE.md), заполнение человеком или извлечение из уже имеющихся материалов с подтверждением. [Нормализация](REQUIREMENT_NORMALIZATION.md).
 
 ---
 [Главная](../../README.md) · [Альбом документации](../README.md)

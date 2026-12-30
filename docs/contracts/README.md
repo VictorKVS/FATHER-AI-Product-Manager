@@ -12,6 +12,10 @@
 - [Первичная инспекция возможностей](CAPABILITY_INSPECTION.md)
 - [Атомарный реестр функций](CAPABILITY_ATOMIC.md) · [CSV](CAPABILITY_ATOMIC.csv)
 
+- [Опросник заказчика](CUSTOMER_QUESTIONNAIRE.md)
+- [Нормализация требований](REQUIREMENT_NORMALIZATION.md)
+- [Производственный маршрут документов](DOCUMENT_PRODUCTION_RAILS.md)
+
 ## Переходы между разделами
 - ← [03. Внешняя модель](../architecture/README.md)
 - [05. Исследования и основания](../research/README.md) →

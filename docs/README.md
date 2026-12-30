@@ -49,3 +49,6 @@
 
 ## Практические сценарии
 - [Альбом учебных запросов и КП](cases/README.md)
+
+## Вход заказчика и производственный маршрут
+- [Опросник](contracts/CUSTOMER_QUESTIONNAIRE.md) · [Нормализация](contracts/REQUIREMENT_NORMALIZATION.md) · [Маршрут](contracts/DOCUMENT_PRODUCTION_RAILS.md)
