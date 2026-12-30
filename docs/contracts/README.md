@@ -10,6 +10,7 @@
 - [Документы Presales](PRESALES_DOCUMENTS.md)
 - [Контракт реестра возможностей](CAPABILITY_REGISTRY.md)
 - [Первичная инспекция возможностей](CAPABILITY_INSPECTION.md)
+- [Атомарный реестр функций](CAPABILITY_ATOMIC.md) · [CSV](CAPABILITY_ATOMIC.csv)
 
 ## Переходы между разделами
 - ← [03. Внешняя модель](../architecture/README.md)

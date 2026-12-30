@@ -4,7 +4,7 @@
 <!-- FATHER-NAV:BEGIN -->
 **Навигация:** [Главная](../../README.md) → [Альбом документации](../README.md) → [05. Исследования и основания](README.md) → Источники
 
-← [Инспекция возможностей](../contracts/CAPABILITY_INSPECTION.md) · [Экономика](../economics/ECONOMICS.md) →
+← [Атомарный реестр](../contracts/CAPABILITY_ATOMIC.md) · [Экономика](../economics/ECONOMICS.md) →
 <!-- FATHER-NAV:END -->
 
 Проверено чтением через GitHub 29.12.2026; зафиксированы SHA содержимого (blob), не SHA коммита.
