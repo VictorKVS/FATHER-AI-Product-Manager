@@ -18,6 +18,7 @@
 | PM-R05 | [Чёрный ящик](../architecture/BLACK_BOX.md), [Профессия](../role/ROLE-PM.md), [Выходы](../contracts/OUTPUTS.md) | [T05](TEST_PLAN.md) | DRAFT |
 | PM-R06 | [D10](../contracts/OUTPUTS.md), [Шаблон](../contracts/DOCUMENT_TEMPLATE.md) | [T06](TEST_PLAN.md) | DRAFT |
 | PM-R07 | [План испытаний](TEST_PLAN.md), [D04/D14](../contracts/OUTPUTS.md) | [T07](TEST_PLAN.md) | DRAFT |
+| PM-R08 | [Каркас AP](../architecture/AGENT_FRAMEWORK.md), [Presales](../architecture/PRESALES_FLOW.md), [документы](../contracts/PRESALES_DOCUMENTS.md), [реестр](../contracts/CAPABILITY_REGISTRY.md), [SEC](../architecture/SEC_PROFILE.md), [экономика](../economics/ECONOMICS.md) | [T08–T12](TEST_PLAN.md) | DRAFT |
 
 Источник требований: [Паспорт идеи](../idea/FTR-PM-IDEA-001.md). Все испытания NOT_RUN.
 

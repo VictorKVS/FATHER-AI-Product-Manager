@@ -20,6 +20,9 @@
 
 Любой TBD/N/A содержит основание, ответственного и условие закрытия. Пустое поле не считается полнотой. Каталоги задают начальную спецификацию; индивидуальные паспорта всех типов будут детализированы далее.
 
+## Сквозная трассировка коммерческого предложения
+Для документов Presales добавлять customer_req_id, request_revision, capability_id/version, evidence_ref, GAP_status, estimate_ref, risk_ref, proposal_clause_id, acceptance_test_id, approval_state по применимости. Подробнее: [контур](../architecture/PRESALES_FLOW.md) и [каталог](PRESALES_DOCUMENTS.md).
+
 ## Связанные документы
 - [Входные документы](INPUTS.md)
 - [Выходные документы](OUTPUTS.md)

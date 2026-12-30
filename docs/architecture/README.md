@@ -5,6 +5,10 @@
 ## Документы раздела
 - [Чёрный ящик](BLACK_BOX.md)
 
+- [Каркас агента AP-01–18](AGENT_FRAMEWORK.md)
+- [Профиль защиты SEC-01–15](SEC_PROFILE.md)
+- [Сквозной контур Presales](PRESALES_FLOW.md)
+
 ## Переходы между разделами
 - ← [02. Профессия](../role/README.md)
 - [04. Контракты документов](../contracts/README.md) →

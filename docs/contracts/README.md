@@ -7,6 +7,9 @@
 - [Шаблон документа](DOCUMENT_TEMPLATE.md)
 - [Выходные документы](OUTPUTS.md)
 
+- [Документы Presales](PRESALES_DOCUMENTS.md)
+- [Контракт реестра возможностей](CAPABILITY_REGISTRY.md)
+
 ## Переходы между разделами
 - ← [03. Внешняя модель](../architecture/README.md)
 - [05. Исследования и основания](../research/README.md) →
